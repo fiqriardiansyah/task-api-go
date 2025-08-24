@@ -1,0 +1,10 @@
+# Environment
+.env
+
+# Air tmp build dir
+tmp/
+
+# Go build output
+*.exe
+*.out
+*.test

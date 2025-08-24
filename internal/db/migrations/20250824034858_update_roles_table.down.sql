@@ -1,0 +1,5 @@
+ALTER TABLE roles
+    ALTER COLUMN name DROP NOT NULL;
+
+ALTER TABLE roles
+DROP CONSTRAINT IF EXISTS roles_name_unique;

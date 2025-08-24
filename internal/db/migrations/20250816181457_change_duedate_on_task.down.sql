@@ -1,0 +1,6 @@
+ALTER TABLE tasks
+    RENAME COLUMN due_date_at TO due_date;
+
+ALTER TABLE tasks
+ALTER COLUMN due_date TYPE TIMESTAMP,
+    ALTER COLUMN due_date DROP DEFAULT;
